@@ -1,4 +1,4 @@
-# scratch-realtime
+# kawaii-gcc
 
 __このリポジトリの内容は[haskell-shoen](https://scrapbox.io/haskell-shoen/scratch-realtime)に移転しました。__
 
